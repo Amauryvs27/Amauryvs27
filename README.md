@@ -1,7 +1,6 @@
-# 👋 Amaury Vargas Soler
+# 👋 Amaury Bargas Soler
 
 ## Data Analyst | Business Intelligence | Python | SQL | Power BI | R
-
 
 Soy analista de datos con enfoque en Business Intelligence, análisis estratégico y automatización de procesos. Me apasiona transformar datos en información útil para la toma de decisiones, optimizar procesos operativos y crear soluciones basadas en datos que generen valor para las organizaciones.
 
@@ -12,7 +11,6 @@ Soy analista de datos con enfoque en Business Intelligence, análisis estratégi
 - 🗄️ SQL y gestión de bases de datos
 - ⚙️ Indicadores clave de desempeño (KPIs)
 - ⛓️ Blockchain y gobierno digital
-
 
 ## 🚀 Sobre mí
 
@@ -25,7 +23,6 @@ Además, estoy ampliando mis conocimientos en:
 - Data Engineering
 - Arquitecturas de datos y analítica moderna
 
-
 ## 🎯 Áreas de especialización
 
 - Análisis exploratorio de datos
@@ -36,7 +33,6 @@ Además, estoy ampliando mis conocimientos en:
 - SQL y modelado de datos
 - Visualización efectiva de información
 - Planeación estratégica y toma de decisiones basada en datos
-
 
 ## 💻 Stack tecnológico
 
@@ -52,7 +48,6 @@ Además, estoy ampliando mis conocimientos en:
 
 ![Skills](https://skillicons.dev/icons?i=python,r,mysql,postgresql,git,github,vscode,html,css)
 
-
 ## 📌 Enfoque profesional
 
 Me interesa contribuir a proyectos donde pueda aplicar análisis de datos, metodologías de BI, automatización y visualización para mejorar la eficiencia operativa y la estrategia organizacional. Busco colaborar en iniciativas relacionadas con:
@@ -63,7 +58,6 @@ Me interesa contribuir a proyectos donde pueda aplicar análisis de datos, metod
 - Análisis empresarial y gestión de KPIs
 - Blockchain y gobierno digital
 - Soluciones de analítica aplicada
-
 
 ## 🤝 Colaboración y oportunidades
 
@@ -81,12 +75,10 @@ También me interesan conversaciones y oportunidades relacionadas con:
 - Machine Learning avanzado
 - Mejores prácticas de GitHub y trabajo colaborativo
 
-
 ## 📫 Contacto
 
 - 💼 [LinkedIn](https://www.linkedin.com/in/amaury-vargas-soler)
 - 🌐 GitHub: [@Yacurizy27](https://github.com/Yacurizy27)
-
 
 ## 📈 Estadísticas de GitHub
 
@@ -95,13 +87,11 @@ También me interesan conversaciones y oportunidades relacionadas con:
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Yacurizy27&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
 </div>
 
-
 ## 🔥 Racha de contribuciones
 
 <div align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=Yacurizy27&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </div>
-
 
 ## 🎯 Objetivos 2026
 
@@ -111,7 +101,6 @@ También me interesan conversaciones y oportunidades relacionadas con:
 - ✅ Aprender desarrollo blockchain con Algorand
 - ✅ Participar en proyectos open source y colaborativos
 - ✅ Construir soluciones de analítica de extremo a extremo
-
 
 ## ⭐ Mensaje
 
