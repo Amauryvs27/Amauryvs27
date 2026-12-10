@@ -1,4 +1,4 @@
-# 👋 Amaury Bargas Soler
+# 👋 Amaury B. Soler
 
 ## Data Analyst | Business Intelligence | Python | SQL | Power BI | R
 
